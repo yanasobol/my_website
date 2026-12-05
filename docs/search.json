@@ -11,13 +11,34 @@
     "href": "index.html",
     "title": "e.e.cummings",
     "section": "",
-    "text": "Форматирование текста\nБывает полужирный шрифт, курсив, моноширинный код, зачёркнутый и жирный курсив.\n\n\n pwd\nПодробнее об Э. Э. Каммингсе можно прочитать в Википедии"
+    "text": "Yana Sobol\n\n2026-12-05"
   },
   {
-    "objectID": "index.html#э.-э.-каммингс",
-    "href": "index.html#э.-э.-каммингс",
+    "objectID": "index.html#о-нём",
+    "href": "index.html#о-нём",
+    "title": "e.e.cummings",
+    "section": "О НЁМ",
+    "text": "О НЁМ\nЭдвард Эстлин Каммингс — американский поэт, художник и драматург, один из самых экспериментальных поэтов XX века. Известен необычной типографикой, отсутствием заглавных букв и игрой со знаками препинания.\n\n\n\n\n\nЭ. Э. Каммингс"
+  },
+  {
+    "objectID": "index.html#ссылки",
+    "href": "index.html#ссылки",
+    "title": "e.e.cummings",
+    "section": "ССЫЛКИ",
+    "text": "ССЫЛКИ\nПодробнее об Э. Э. Каммингсе можно прочитать в Википедии."
+  },
+  {
+    "objectID": "index.html#таблицы",
+    "href": "index.html#таблицы",
+    "title": "e.e.cummings",
+    "section": "ТАБЛИЦЫ",
+    "text": "ТАБЛИЦЫ\n\n\n\nГод\nСборник\n\n\n\n\n1923\nTulips and Chimneys\n\n\n1925\n& (AND)\n\n\n1926\nis 5\n\n\n1938\nCollected Poems\n\n\n\n\nlibrary(ggplot2)\nbooks &lt;- data.frame(\n  title = c(\"Tulips and Chimneys\", \"& (AND)\", \"is 5\", \"Collected Poems\"),\n  year  = c(1923, 1925, 1926, 1938)\n)\nbooks$gap &lt;- c(NA, diff(books$year))\nggplot(books[!is.na(books$gap), ], aes(x = reorder(title, -year), y = gap)) +\n  geom_col(fill = \"steelblue\") +\n  coord_flip() +\n  labs(x = NULL, y = \"Лет с предыдущего сборника\") +\n  theme_minimal()\n\n\n\n\nИнтервалы между сборниками в годах"
+  },
+  {
+    "objectID": "index.html#section-1",
+    "href": "index.html#section-1",
     "title": "e.e.cummings",
     "section": "",
-    "text": "Форматирование текста\nБывает полужирный шрифт, курсив, моноширинный код, зачёркнутый и жирный курсив.\n\n\n pwd\nПодробнее об Э. Э. Каммингсе можно прочитать в Википедии"
+    "text": "Note\n\n\n\nКаммингс часто подписывал свои стихи строчными буквами — даже собственное имя иногда писал как «e.e. cummings»."
   }
 ]
